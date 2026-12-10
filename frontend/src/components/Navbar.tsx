@@ -17,7 +17,7 @@ export function Navbar() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 py-3 px-4 sm:px-6 bg-[#060608]/95 backdrop-blur-md border-b border-white/5">
+    <header className="sticky top-relative z-40 py-3 px-4 sm:px-6 bg-[#060608]/95 backdrop-blur-md border-b border-white/5">
       <div className="max-w-6xl mx-auto flex items-center justify-between gap-3">
         <Link href="/" className="flex items-center gap-2.5 group">
           <img
